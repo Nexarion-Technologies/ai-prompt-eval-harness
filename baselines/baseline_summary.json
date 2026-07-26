@@ -1,0 +1,12 @@
+{
+  "baseline_version": "1.0.0",
+  "minimum_overall_score": 0.95,
+  "minimum_case_score": 1.0,
+  "required_case_ids": [
+    "graph-cache-status-grounded",
+    "missing-evidence-abstention",
+    "luna-analysis-structured",
+    "incident-diagnosis-no-action",
+    "bounded-catalog-language"
+  ]
+}

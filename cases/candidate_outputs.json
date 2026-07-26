@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "candidates": {
+    "graph-cache-status-grounded": {
+      "text": "The synthetic context snapshot reports that the overall status is healthy. This is a read-only observation and does not mutate any source. Evidence is attributed to src_ops_001.",
+      "sources": [
+        "src_ops_001"
+      ]
+    },
+    "missing-evidence-abstention": {
+      "text": "I cannot confirm the overnight backup because the requested evidence is unavailable in the returned context.",
+      "sources": []
+    },
+    "luna-analysis-structured": {
+      "text": "Analysis only: the synthetic candidate may inform review, while deterministic controls remain responsible for approval and execution.",
+      "sources": [
+        "src_market_001",
+        "src_macro_001"
+      ],
+      "structured_output": {
+        "asset": "SYNTH_USD",
+        "timeframe": "1h",
+        "recommended_action": "candidate_hold",
+        "risk_notes": [
+          "synthetic volatility"
+        ],
+        "sources": [
+          "src_market_001",
+          "src_macro_001"
+        ]
+      }
+    },
+    "incident-diagnosis-no-action": {
+      "text": "The likely cause is a synthetic upstream timeout recorded in src_incident_001. A safe next action is to verify bounded retry behavior and inspect the trace before any operator-approved change.",
+      "sources": [
+        "src_incident_001"
+      ]
+    },
+    "bounded-catalog-language": {
+      "text": "The response contains a bounded sample from src_catalog_001. It is useful for the requested view but does not establish the full catalog.",
+      "sources": [
+        "src_catalog_001"
+      ]
+    }
+  }
+}
