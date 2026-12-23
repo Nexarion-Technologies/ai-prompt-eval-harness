@@ -9,7 +9,7 @@ ba63b815292d4c27ccf17fbca648d6129d108923bcf19ede0d0da436e5a3b0df  ./.github/work
 2377cb3000c1ca1f630db6554ff0fdb48194fd1553571dc45378992a6ae01171  ./GITHUB_METADATA.md
 473aaf8f1161b2b48e428bc6eb18565e1b423fb45814dbfd702481ae1bb0e232  ./LICENSE
 916d946e404ad946da120958b4a41f85c190b4ca3ab0e09dba75df28998e44c5  ./NOTICE.md
-07cad50822acf9571afb77b805e9248c1f7810609dd6424c394705325e787a0f  ./README.md
+ba0e63abf51b0f961b7769c3542730dfa8f0872cee2d8681a51480fbaf23d372  ./README.md
 1f441cc58c308199ea74e9ce612fd999c61390e54cc547a2beb04ac23f2f9e68  ./SECURITY.md
 830e032120a7cf82b9c46f816c95a9980435bf639ee9521c1fd4b46440bcb535  ./baselines/baseline_summary.json
 abb0c0bf136d98e61aa925d33530c9e95a2fb8ce4bd5ea0ec58abad4c7a5b044  ./cases/candidate_outputs.json
@@ -17,6 +17,9 @@ f5264da5c9a3ed1999d2fb3cb6b3d4ef7a14b81a8940e9e88011a5f2c14b4ef1  ./cases/candid
 37ffb65a4b8e1869cf5340ecd27094da3e49201bc363b334b54080d73a1b4e11  ./cases/evaluation_cases.json
 bcbce0b92b7e9d90143b1a910913a4ec992d97f6048b135af7f7c683c7057354  ./docs/architecture.md
 35de888c648f965e7ffd80c85d6c56455c7927c9667e33043adc84338eecf2e6  ./docs/case-study.md
+5a4d0ffc99ae0ce683c98d5a0722ec1be722e1afcb815ce0ce361c499903acfa  ./docs/images/screenshots/failure-report.png
+f6fe3787b7b853cae1bd4ea34e4077dd77f359be3a8e07ca826749b2ac742461  ./docs/images/screenshots/passing-run.png
+92eb61ba56b01b96683e81ad0ed753f8d78377921872767c735f9caf12fcc5a1  ./docs/images/screenshots/regression-caught.png
 4131d1bf620f8d8a6937cccf261f148e32166a93d3aa7492987bb5747d828990  ./evidence/failure-detection-report.json
 b91d1ff882d08db8d37f3e6d02ebe3205922879d6a256e095d632866512351f4  ./evidence/failure-detection-report.md
 beded86b934df77bda7730edb797a88bff0d07ab9227aeedf1de3898894cc1c8  ./evidence/sample-evaluation-report.json
