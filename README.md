@@ -14,6 +14,19 @@ A fluent answer is not evidence that an AI workflow behaved correctly. This
 harness turns policy expectations into JSON test cases and produces a machine-
 readable report plus a reviewer-friendly Markdown summary.
 
+## See it running
+
+The prompts and candidate outputs are the synthetic files in cases/. The harness is deterministic and calls no model API.
+
+![Passing run](docs/images/screenshots/passing-run.png)
+*Passing run: the harness evaluates five synthetic cases, writes the report and exits 0; the unit tests pass.*
+
+![Failure demo](docs/images/screenshots/regression-caught.png)
+*Failure demo: a deliberately bad synthetic candidate (an unsupported "I restarted" claim, missing source IDs) fails the case and the regression gate, and the command exits 1.*
+
+![The generated Markdown report from the failure demo, rendered as HTML](docs/images/screenshots/failure-report.png)
+*The generated Markdown report from the failure demo, rendered as HTML.*
+
 ## Quick start
 
 ```bash
